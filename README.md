@@ -1,4 +1,4 @@
-﻿# 2026-IN421107-PhatTrienPhanMemHuongDoiTuong
+# 2026-IN421107-PhatTrienPhanMemHuongDoiTuong
 
 | Thông tin | Chi tiết |
 |---|---|
@@ -7,7 +7,11 @@
 | MSSV | 0024416066 |
 | Lớp | ĐHCNTT24A-IT |
 
-- [Chương 1](Chuong%201/)
-- [Chương 2: SOLID Patterns](Chuong%202/)
+- [Bài tập chương 1](Chuong%201/)
+- [Bài tập chương 2](Chuong%202/)
+- [Bài tập chương 3](Chuong%203/)
+- [Bài tập chương 4](Chuong%204/)
+- [Bài tập chương 5](Chuong%205/)
+- [Bài tập chương 6](Chuong%206/)
 
-- [Chương 3: Clean Architecture và REST API](Chuong%203/)
+[![CI](https://github.com/0024416066-ship-it/2026-IN421107-PhatTrienPhanMemHuongDoiTuong/actions/workflows/ci.yml/badge.svg)](https://github.com/0024416066-ship-it/2026-IN421107-PhatTrienPhanMemHuongDoiTuong/actions/workflows/ci.yml)
