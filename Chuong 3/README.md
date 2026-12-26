@@ -1,4 +1,4 @@
-﻿# Chương 3: Clean Architecture và REST API
+# Bài tập chương 3
 
 Thư mục `solution` chứa lời giải hoàn chỉnh; `starter` chứa mã khởi đầu và bài tập.
 
@@ -6,7 +6,7 @@ Thư mục `solution` chứa lời giải hoàn chỉnh; `starter` chứa mã kh
 
 ```powershell
 cd solution
- dotnet run --project .\EduHub.API\EduHub.API.csproj
+dotnet run --project .\EduHub.API\EduHub.API.csproj
 ```
 
 Mở `http://localhost:5000/swagger` để xem API.
