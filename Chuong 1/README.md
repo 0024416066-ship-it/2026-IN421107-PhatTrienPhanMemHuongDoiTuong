@@ -1,4 +1,4 @@
-﻿# Chương 1 — EduHub
+# Bài tập chương 1
 
 Ứng dụng console quản lý câu lạc bộ hiến máu, thành viên, sự kiện, đăng ký và điểm danh.
 
